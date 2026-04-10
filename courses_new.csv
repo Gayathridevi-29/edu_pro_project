@@ -1,0 +1,4 @@
+CourseID,CourseName,CourseCategory,CourseType,CourseLevel
+101,Python,Programming,Online,Beginner
+102,Data Science,Analytics,Online,Intermediate
+103,AI,Tech,Online,Advanced
